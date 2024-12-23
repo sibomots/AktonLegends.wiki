@@ -1,26 +1,75 @@
-# To-do
+# Plans
 
-1. Ore blocks
-2. Worldgen for Biomes
-3. Test drops for ores
-4. Test smeltery function in vanilla furnace
-5. Hierarchy of metals, alloys, substances derived fromm blocks
-6. Foods, herbs, recipes
-7. Custom items
-8. Tools that participate with system.
-9. Weapons from certain metals/alloys
-10. Trims
-11. Enchantments
-12. Bloomery model artwork (3D mesh/textures)
-13. Mobs from Ice Mountains, Old Forest
-14. Special Water dynamics
-15. Campfire TE.
-16. Biome with new trees, plants
-17. Acheivement chains
-18. Interop check with some basic mods
-19. Sound
-20. Rework existing recipe to force into Akton limits
-21. Integrate with other limit mods (Tcon, etc.)
-22. NPC's (if there is time?)
-23. Sleep
+There's a lot to unpack and try to understand.
+
+Each of these has issues and concepts to understand, code to
+understand and abstract/implement.
+
+(Not in any particular order, but mostly in order?)
+
+
+# Ore Blocks
+## Worldgen for Biomes
+## Integration with Preferred Biomes
+## Test drops for ores
+
+# Experiment with *Add-Ons*
+Eventually the mod will need to be broken up into
+parts. A core and selected add-on's.  
+
+The monolithic mod is not the ideal goal.
+
+
+# Plan Trajectory
+
+# Hierarchy of Things
+## Raw Metals
+## Alloys
+## Derived Substances
+
+# Smeltery Function
+## Check Balance
+### With Vanilla Furnace
+### With Others?
+
+# Foods, Herbs (Recipes)
+# Custom Items
+# Tools
+## Recipes (new)
+## Integration with Vanilla/selected mods
+
+# Weapons
+## From certain metals/alloys
+
+# Enchantments
+## Trims
+
+# Artwork
+## Bloomery model artwork
+(3D mesh/textures)
+# Mobs
+## From Ice Mountains
+## Old Forest
+## Warf
+# Special water Dynamics
+## Water based kinetic energy
+Dams, water-wheel
+## Windmills
+# Campfire
+## Esthetics
+## Split wood
+## Cooking over open flame
+## Spellcasting
+
+# New Biomes
+## New trees
+## Plants
+# Acheivement chains
+# Interop check with some basic mods
+# Sound
+# Overhauls
+## Rework existing recipe to force into Akton limits
+## Other hunger/achievement overhauls
+## Integrate with other limit mods
+# NPC's (if there is time?)
 
