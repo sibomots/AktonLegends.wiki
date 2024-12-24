@@ -45,6 +45,7 @@ to the Crystal's that are incorporated into the [Lore](Lore) of the Mod back-sto
 
 ### Stonescaping
 
+```
 @BOOK{Whitner1993-zi,
   title     = "Stonescaping",
   author    = "Whitner, Jan Kowalczewski",
@@ -53,6 +54,7 @@ to the Crystal's that are incorporated into the [Lore](Lore) of the Mod back-sto
   year      =  1993,
   address   = "North Adams, MA"
 }
+```
 
 Summary: Pictures and drawings of stonework used in gardens.  The taxonomy (names of things)
 and hierarchy of objects/items and blocks that would be commonly used in pastoral and garden
